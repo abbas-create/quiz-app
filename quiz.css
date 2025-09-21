@@ -1,0 +1,113 @@
+body{
+    background-color:silver;
+}
+html body{
+height: 100%;
+}
+
+html{
+    scroll-behavior: smooth;
+}
+
+
+.container-title{
+    display: block;
+    margin: 350px;
+    height: 150px;
+    text-align: center;
+    opacity: 0.9;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    font-weight: 800;
+    color: black;
+}
+
+h1 p{
+    margin: 20px
+}
+
+
+.difficulty-easy{
+    margin: 500px;
+    padding-bottom:30px ;
+    text-align: center;
+    border: 9px solid grey;
+    border-radius: 50px;
+    backdrop-filter: blur(5px);
+}
+
+.difficulty-easy label{
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    font-weight: 900;
+}
+
+.difficulty-easy img{
+    width: 25px;
+    height: 20;
+}
+.difficulty-easy h2{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-weight: 400;
+}
+.difficulty-easy .text-1{
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    font-size: 18px;
+    font-weight: 400;
+}
+.difficulty-intermediate{
+    margin: 500px;
+    padding-bottom:30px ;
+    text-align: center;
+    border: 9px solid grey;
+    border-radius: 50px;
+    backdrop-filter: blur(5px);
+    color: black;
+    
+}
+.difficulty-intermediate label{
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    font-weight: 900;
+}
+
+.difficulty-intermediate img{
+    width: 25px;
+    height: 20;
+}
+.difficulty-intermediate h2{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-weight: 400;
+}
+.difficulty-intermediate .text-2{
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    font-size: 18px;
+    font-weight: 400;
+}
+.difficulty-Hard{
+    margin: 500px;
+    padding-bottom:30px ;
+    text-align: center;
+    border: 9px solid grey;
+    border-radius: 50px;
+    backdrop-filter: blur(5px);
+}
+.difficulty-Hard label{
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    font-weight: 900;
+}
+
+.difficulty-Hard img{
+    width: 25px;
+    height: 20;
+}
+.difficulty-Hard h2{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-weight: 400;
+}
+.difficulty-Hard .text-3{
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    font-size: 18px;
+    font-weight: 400;
+}
+
+button{
+    text-align: center;
+}
